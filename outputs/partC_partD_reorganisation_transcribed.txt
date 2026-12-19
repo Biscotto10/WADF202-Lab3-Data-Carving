@@ -1,0 +1,14 @@
+# Typed from the terminal after moving the Part C output files out of partD
+~/WADF202-Lab3$ mv partD/Billing_Letter.doc partD/Client_Info.mdb partD/istat_5.txt partD/istat_8.txt partD/blkstat_33.txt partC/
+
+~/WADF202-Lab3$ ls partC
+Billing_Letter.doc  Client_Info.mdb  fls_deleted.txt  img_stat.txt  istat_8.txt
+blkstat_33.txt      fls_all.txt      fsstat.txt       istat_5.txt   mmls.txt
+
+~/WADF202-Lab3$ ls partD
+binwalk_dd.txt     eoi_offsets.txt              J_ub_law.jpg
+binwalk_jpg.txt    File_carving_recovered.docx  _J_ub_law.jpg.extracted
+dd_embedded_1.txt  File_Carving_recovered.pptx  readme_txt_content.txt
+dd_embedded_2.txt  hashes_docs_partD.txt        soi_offsets.txt
+embedded_1.jpg     hashes_embedded.txt
+embedded_2.jpg     hashes_partD.txt

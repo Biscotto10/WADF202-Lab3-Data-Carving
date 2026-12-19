@@ -1,0 +1,7 @@
+# Typed from screenshot F_03_active_conf.png (grep -v '^#' scalpel_lab3.conf | grep -v '^$')
+# columns: extension, case-sensitive, max carve size (bytes), header, footer, search direction
+gif   y   5000000     \x47\x49\x46\x38\x37\x61       \x00\x3b
+gif   y   5000000     \x47\x49\x46\x38\x39\x61       \x00\x3b
+jpg   y   5242880     \xff\xd8\xff???Exif            \xff\xd9    REVERSE
+jpg   y   5242880     \xff\xd8\xff???JFIF            \xff\xd9    REVERSE
+png   y   20000000    \x50\x4e\x47?                  \xff\xfc\xfd\xfe

@@ -1,0 +1,7 @@
+# JPEGs recovered with icat -o 128 from the USB image (screenshots E_13, E_14, E_15)
+# J_ub_law_inode41.jpg has the same hashes as the original J_ub_law.jpg
+# format: md5  sha256  name
+597cef9fa6bab3b73312e8e274364b04  eee248644fe8235ea159514fbe1518af8cb269cf1f76ddba1dfb3a6d94092f24  recovered_tsk/CarvedImage_inode711.jpg
+e833e245176b08a46508e26961116bb4  380d8c821e6490b84a4391f284a3b58799cb817d769eb6b25d381f3d21e503c4  recovered_tsk/i-love-cats_inode720.jpg
+83a360ac7f7e0ca318e5bfe39f95f137  238ff34393c50e52c0e8b14fcff8ec7dc29e23914dbc435f8ef998d172a91468  recovered_tsk/J_ub_law_inode41.jpg
+4522bab67a4009b39db1325b760bc839  abf368bfcd25e1085377c19c4edaacdd0ad79ba44320ded76fd339809f9d2c07  recovered_tsk/J_ub_night_inode44.jpg

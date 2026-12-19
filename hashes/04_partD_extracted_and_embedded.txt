@@ -1,0 +1,16 @@
+# Part D: binwalk --dd='.*' pieces (screenshot D_04) and manual embedded JPEGs (D_09)
+238ff34393c50e52c0e8b14fcff8ec7dc29e23914dbc435f8ef998d172a91468  _J_ub_law.jpg.extracted/0
+9de2413e10d939692027f3eedab4804d3c17ac049cbe9ba441e90fd60655664a  _J_ub_law.jpg.extracted/68DC
+cfd419401800f7da7432a988cea4e1601e23363fbfdec8caa29ddf1c0b1232ae  _J_ub_law.jpg.extracted/C
+3003cc5b80b474c209fa9dacdf1ee591  embedded_1.jpg
+3003cc5b80b474c209fa9dacdf1ee591  embedded_2.jpg
+f47359e0aca4b23c876ac78888819e0c5a58e71e53c0a1a0f9005115a20c4c9d  embedded_1.jpg
+f47359e0aca4b23c876ac78888819e0c5a58e71e53c0a1a0f9005115a20c4c9d  embedded_2.jpg
+# recovered from the USB image with icat (inodes 714 and 717), screenshot D_11
+a8c1d11f78a2df8a7f2e618320c7a3fc97438bc36c07de9fc12a2673588e38bf  File_carving_recovered.docx
+ff9c29cfebe309f5a66228838bc1798951b9f0853b179657ab8b825dd608ba27  File_Carving_recovered.pptx
+
+# JPEG stored in the recovered Word document (screenshot D_15)
+# image_manual.jpeg (dd skip=3934 count=85046), word/media/image1.jpeg (binwalk -e) and unzip -p give the same value.
+# It is also the SHA-256 of CarvedImage.jpg (inode 711).
+eee248644fe8235ea159514fbe1518af8cb269cf1f76ddba1dfb3a6d94092f24  image_manual.jpeg

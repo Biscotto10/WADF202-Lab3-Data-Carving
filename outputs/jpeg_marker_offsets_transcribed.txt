@@ -1,0 +1,5 @@
+# Typed from screenshot D_05_soi_eoi_offsets.png (LC_ALL=C grep -obUaP on J_ub_law.jpg, file size 1692150 bytes)
+SOI  FFD8FF at byte offsets: 0, 1198, 8538
+EOI  FFD9   at byte offsets: 6130, 13470, 1692148
+embedded_1.jpg: skip=1198  count=6130+2-1198  = 4934
+embedded_2.jpg: skip=8538  count=13470+2-8538 = 4934

@@ -1,0 +1,21 @@
+# First N bytes of a carved file compared with the file recovered by icat (screenshot F_10)
+# N = size of the icat file
+inode 41  (J_ub_law.jpg)               N=1692150
+  icat   238ff34393c50e52c0e8b14fcff8ec7dc29e23914dbc435f8ef998d172a91468
+  carved 238ff34393c50e52c0e8b14fcff8ec7dc29e23914dbc435f8ef998d172a91468   jpg-2-0/00000004.jpg   identical
+inode 720 (i-love-cats-cute-cats.jpg)  N=99347
+  icat   380d8c821e6490b84a4391f284a3b58799cb817d769eb6b25d381f3d21e503c4
+  carved 380d8c821e6490b84a4391f284a3b58799cb817d769eb6b25d381f3d21e503c4   jpg-3-0/00000010.jpg   identical
+
+# Original evidence re-checked on Sat 19 Dec 2026 10:38:26 WAT (screenshot F_11): sha256sum -c hashes_originals_sha256.txt
+120M.7z: OK
+Ch01InChap01.dd: OK
+hashes_originals_md5.txt: OK
+J_ub_law.jpg: OK
+
+# Second comparison (screenshot F_14)
+inode 44  (J_ub_night.jpg)             abf368bfcd25e1085377c19c4edaacdd0ad79ba44320ded76fd339809f9d2c07  = first N bytes of jpg-2-0/00000005.jpg   identical
+inode 711 (CarvedImage.jpg)            eee248644fe8235ea159514fbe1518af8cb269cf1f76ddba1dfb3a6d94092f24  = first N bytes of jpg-3-0/00000008.jpg   identical
+
+# Third comparison (screenshot F_15)
+inode 711 (CarvedImage.jpg)            eee248644fe8235ea159514fbe1518af8cb269cf1f76ddba1dfb3a6d94092f24  = first N bytes of jpg-3-0/00000009.jpg   identical (second copy, starts mid-cluster)

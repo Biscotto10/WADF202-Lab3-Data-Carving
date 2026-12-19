@@ -1,0 +1,5 @@
+# Files extracted from 120M.7z (screenshots E_05 and F_07)
+# The MD5 of usb_fat_carving.001 equals the MD5 written in the FTK Imager log (E_03). SHA-256 was identical before analysis and after carving (F_07).
+# format: size  md5  sha256  name
+124780544  ba4a1d0ba49f4a6667b00a3b3b85e604  9bfe4b5634ade30764f0e581a4686930f7fab0472378595b789b0cdb248c91d9  120M/usb_fat_carving.001
+1685  568d6b183c03ff6f3e01e3915846be60  8ce881de3634608d9be0d92b2761c4d17653836d760bf9a98f1ec8b1fbb6fce5  120M/usb_fat_carving.001.txt
